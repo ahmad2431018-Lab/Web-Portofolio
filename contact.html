@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Ahmad Ilham Al Ghifari</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="portofolio.html">Portofolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="contact">
+        <h2 class="formtitle">Form Konsultasi IT</h2>
+
+        <form>
+            <label for="nama">Nama: </label>
+            <input type="text" id="nama" name="nama" placeholder="Masukan nama anda" required>
+
+            <label for="email">Email: </label>
+            <input type="text" id="email" name="email" placeholder="Masukan alamat email" required>
+            
+            <label for="topik">Topik Konsultasi: </label>
+            <select name="topik" id="topik">
+                <option value="" disabled selected>Pilihan</option>
+                <option value="web">Pembuatan Web</option>
+                <option value="UI/UX">Design UI/UX</option>
+                <option value="app">Aplikasi Mobile</option>
+            </select>
+
+            <label for="pesan"></label>
+            <textarea name="pesan" id="pesan" placeholder="Masukan Permintaan Anda"></textarea>
+
+            <div class="radio">
+                <p>Apakah Anda pernah bekerja sama dengan saya sebelumnya?</p>
+                <label><input type="radio" name="pengalaman" value="ya">Ya</label>
+                <label><input type="radio" name="Pengalaman" value="tidak">Tidak</label>
+            </div>
+
+            <label><input type="checkbox" required>Saya Setuju dengan kebijakan privasi</label>
+
+            <button type="submit">Kirim</button>
+        </form>
+    </section>
+
+    <footer>&copy; 2025 Ahmad Ilham | <a href="https://www.itpln.ac.id" target="_blank">ITPLN</a></footer>
+    
+</body>
+</html>
